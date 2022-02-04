@@ -20,6 +20,13 @@
     - [フロントエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-frontend)
     - [バックエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-backend)
 1. バックエンドローカルリポジトリ直下のDBディレクトリにあるinstall.batを実行してください。
+1. 以下の手順でPowershellを使用して暗号鍵を生成してください(現時点では実際に復号が行われていないため、手持ちのキーペアがあれば流用して頂いても大丈夫です)。
+    ```
+    # 暗号鍵を使用する部分に関しては現在実装中のため、鍵生成の手順が変更されることがあります。
+    ssh-keygen.exe -q -t rsa -b 4096 -C '""' -N '""' -f private.key
+    ```
+1. 上記で作成した```private.key.pub```を```public.key```にリネームしてください。
+1. ```private.key```,```public.key```をバックエンド側の```backendapp/config/development/```に配置してください。
 1. フロントエンドローカルリポジトリ直下で以下のコマンドを入力してください。
     ```
     npm ci
