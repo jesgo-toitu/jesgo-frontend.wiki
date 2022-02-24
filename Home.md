@@ -16,7 +16,7 @@
 1. インストーラーを実行し、パスワード以外はデフォルト設定のままインストールを進めてください。パスワードは```12345678```に設定してください。
 
 ## 3. フロントエンド、バックエンドそれぞれの起動準備
-1. フロントエンド、バックエンドそれぞれのリポジトリをクローンし、prototypeブランチを選択してください。  
+1. フロントエンド、バックエンドそれぞれのリポジトリをクローンし、masterブランチを選択してください。  
     - [フロントエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-frontend)
     - [バックエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-backend)
 1. バックエンドローカルリポジトリ直下のDBディレクトリにあるを01_create.sql, 02_insert.sqlを順次データベースへ適用してください。
@@ -27,6 +27,7 @@
     ```
 1. 上記で作成した```private.key.pub```を```public.key```にリネームしてください。
 1. ```private.key```,```public.key```をバックエンド側の```backendapp/config/development/```に配置してください。
+1. postgresqlに別のパスワードが設定されている場合はバックエンド側の```backendapp\config\development\index.ts```内、```devVariables->password```の値を書き換えてください。
 1. フロントエンドローカルリポジトリ直下で以下のコマンドを入力してください。
     ```
     npm ci
