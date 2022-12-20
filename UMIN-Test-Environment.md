@@ -15,6 +15,12 @@ https://c.umin.ac.jp/idctest/list
 
 
 ## サンプルCSV
+【2022/12/20追加】
+
+[go-cc_template.xlsx](https://github.com/jesgo-toitu/jesgo-frontend/files/10263690/go-cc_template.xlsx)
+
+[2023子宮頸癌実施要項（修正履歴あり）_20221130（確定）.docx](https://github.com/jesgo-toitu/jesgo-frontend/files/10263691/2023._20221130.docx)
+
 【2022/12/16追加】
 
 [go-ov_template.xlsx](https://github.com/jesgo-toitu/jesgo-frontend/files/10241527/go-ov_template.xlsx)
