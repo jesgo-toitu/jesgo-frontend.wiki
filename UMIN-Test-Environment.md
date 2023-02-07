@@ -15,6 +15,12 @@ https://c.umin.ac.jp/idctest/list
 
 
 ## サンプルCSV
+【2023/02/08追加】
+
+[アップロードデータ.zip](https://github.com/jesgo-toitu/jesgo-frontend/files/10680197/default.zip)
+
+[アップロードしたデータのダウンロード.zip](https://github.com/jesgo-toitu/jesgo-frontend/files/10680199/default.zip)
+
 【2022/12/20追加】
 
 [go-cc_template.xlsx](https://github.com/jesgo-toitu/jesgo-frontend/files/10263690/go-cc_template.xlsx)
