@@ -3,8 +3,7 @@
 ## テスト環境URL
 https://c.umin.ac.jp/idctest/list
 
-ID：aizawa-ind
-PW：Se2fajx1
+ID：aizawa-ind　　　PW：Se2fajx1
 
 ## 2022/9/28時点の開発状況
 1. メニュー（TOP）画面の1.新規データ入力欄に「一括登録」ボタンを設置
