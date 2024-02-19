@@ -21,7 +21,7 @@
     - [フロントエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-frontend)
     - [バックエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-backend)
 1. クライアントとサーバが別の場合、フロントエンド側の```src\common\Const.ts```内、````const END_POINT```の値をサーバアドレスに書き換えてください。
-1. バックエンドローカルリポジトリ直下のDBディレクトリにあるを01_create.sql, 02_insert.sqlを順次データベースへ適用してください。
+1. バックエンドローカルリポジトリ直下のDBディレクトリにある`01_create.sql`, `02_insert.sql`を順次データベースへ適用してください。
 	- SQLはpgAdmin4に貼り付けて実行してください
 	- SQLの上部にある`\c jesgo_db;`は不要ですので、除いてから実行してください
 1. 以下の手順でPowershellを使用して暗号鍵を生成してください(現時点では実際に復号が行われていないため、手持ちのキーペアがあれば流用して頂いても大丈夫です)。
