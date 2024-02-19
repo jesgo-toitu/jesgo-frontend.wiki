@@ -60,4 +60,4 @@
 
 ## 6. スキーマファイルの登録
 初回導入時はスキーマが登録されていないため、以下を参考にしてスキーマを登録してください  
-https://github.com/jesgo-toitu/jesgo-frontend/wiki/Import-schema-file
+[スキーマファイルをデータベースに登録](https://github.com/jesgo-toitu/jesgo-frontend/wiki/Import-schema-file)
