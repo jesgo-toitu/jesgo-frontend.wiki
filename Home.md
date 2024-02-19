@@ -50,7 +50,7 @@
     ```
 1. バックエンドローカルリポジトリ直下で以下のコマンドを入力してください。
     ```
-    node .\backendapp\app.js
+    npm run dev-start
     ```
 1. [http://localhost:3030/login](http://localhost:3030/login) でログインページにアクセスできます。  
 ユーザ名、パスワードはそれぞれ```systemuser```,```systempassword```を入力してください。
