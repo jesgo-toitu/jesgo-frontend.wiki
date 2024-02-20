@@ -20,7 +20,7 @@
 1. フロントエンド、バックエンドそれぞれのリポジトリをクローンし、masterブランチを選択してください。  
     - [フロントエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-frontend)
     - [バックエンドリポジトリURL](https://github.com/jesgo-toitu/jesgo-backend)
-1. クライアントとサーバが別の場合、フロントエンド側の```src\common\Const.ts```内、````const END_POINT```の値をサーバアドレスに書き換えてください。
+1. クライアントとサーバが別の場合、フロントエンド側の```src\common\Const.ts```内、```const END_POINT```の値をサーバアドレスに書き換えてください。
 1. バックエンドローカルリポジトリ直下のDBディレクトリにある`01_create.sql`, `02_insert.sql`を順次データベースへ適用してください。
 	- SQLはpgAdmin4に貼り付けて実行してください
 	- 01_create.sql内にある`CREATE DATABASE`の部分は先に個別に実行してください。(他のクエリを含んでいるとエラーになります)
