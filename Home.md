@@ -23,6 +23,7 @@
 1. クライアントとサーバが別の場合、フロントエンド側の```src\common\Const.ts```内、````const END_POINT```の値をサーバアドレスに書き換えてください。
 1. バックエンドローカルリポジトリ直下のDBディレクトリにある`01_create.sql`, `02_insert.sql`を順次データベースへ適用してください。
 	- SQLはpgAdmin4に貼り付けて実行してください
+	- 01_create.sql内にある`CREATE DATABASE`の部分は先に個別に実行してください。(他のクエリを含んでいるとエラーになります)
 	- SQLの上部にある`\c jesgo_db;`は不要ですので、除いてから実行してください
 1. 以下の手順でPowershellを使用して暗号鍵を生成してください(現時点では実際に復号が行われていないため、手持ちのキーペアがあれば流用して頂いても大丈夫です)。
     ```
@@ -30,8 +31,8 @@
     ssh-keygen.exe -q -t rsa -b 4096 -C '""' -N '""' -f private.key
     ```
 1. 上記で作成した```private.key.pub```を```public.key```にリネームしてください。
-1. ```private.key```,```public.key```をバックエンド側の```backendapp/config/development/```に配置してください。
-1. postgresqlに別のパスワードが設定されている場合はバックエンド側の```backendapp\config\development\index.ts```内、```devVariables->password```の値を書き換えてください。
+1. ```private.key```,```public.key```をバックエンド側の```backendapp/config/keys/```に配置してください。(keysフォルダは手動で作成)
+1. postgresqlに別のパスワードが設定されている場合はバックエンド側の```backendapp\config\config.json```内、```password```の値を書き換えてください。
 1. フロントエンドローカルリポジトリ直下で以下のコマンドを入力してください。
     ```
     npm ci
@@ -40,7 +41,7 @@
 1. バックエンドローカルリポジトリ直下で以下のコマンドを入力してください。
     ```
     npm ci
-    npx tsc
+    npx tsc または npm run build
     ```
 
 ## 4. フロントエンド、バックエンドそれぞれの起動
